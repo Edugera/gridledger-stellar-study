@@ -193,7 +193,6 @@ Future GridLedger examples should define numeric boundaries and units explicitly
 - Documentation should reflect the actual code and executed evidence.
 
 ## 12. References
-## 12. References
 
 - TUSST Act 01: To be added after completing the official lesson.
 - Rust documentation: https://doc.rust-lang.org/book/
