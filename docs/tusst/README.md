@@ -42,3 +42,16 @@ Examples of valid evidence include:
 - transaction hash;
 - contract ID;
 - documented error correction.
+
+## Learning Progress
+
+| Module | Status |
+|---------|---------|
+| Rust Fundamentals | 🟡 In Progress |
+| Control Flow | ⬜ Not Started |
+| Standard Library | ⬜ Not Started |
+| Option | ⬜ Not Started |
+| Result | ⬜ Not Started |
+| Stellar 101 | ⬜ Not Started |
+| Soroban Contracts | ⬜ Not Started |
+| SoroHunter | ⬜ Planned |
