@@ -1,0 +1,6 @@
+[package]
+name = "act-01-hello-gridledger"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
