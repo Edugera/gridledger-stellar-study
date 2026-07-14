@@ -3,6 +3,7 @@
 ## Status
 
 - Status: In progress
+- Current Progress: Skirmish 1.2 completed
 - Platform: TUSST
 - Topic: Rust Fundamentals
 - Started at: 2026-07-14
@@ -29,11 +30,13 @@ Compreender a estrutura básica de uma aplicação Rust e praticar variáveis, t
 ## 3. Exercises Completed
 
 | Exercise | Status | Evidence |
-|---|---|---|
-| Create a Rust binary project | Completed | `examples/rust/act-01-hello-gridledger` |
-| Execute the application | Completed | Successful `cargo run` |
-| Execute the test command | Completed | Successful `cargo test` with zero tests |
-| Complete the TUSST Act 01 exercises | Not started | |
+|----------|---------|----------|
+| Rust project created | Completed | Local Cargo project |
+| cargo run executed | Completed | Successful execution |
+| cargo test executed | Completed | Zero tests executed successfully |
+| TUSST Skirmish 1.1 | Completed | Completed on TUSST |
+| TUSST Skirmish 1.2 – The Unbending Blade | Completed | Screenshot + TUSST progress |
+| Remaining Act 01 lessons | In progress | |
 
 ## 4. Reproducible Example
 
@@ -191,6 +194,16 @@ Future GridLedger examples should define numeric boundaries and units explicitly
 - Nested Git repositories should be avoided unless intentionally using submodules.
 - A successful `cargo test` with zero tests confirms compilation, but not application behavior.
 - Documentation should reflect the actual code and executed evidence.
+### Update — Skirmish 1.2
+
+Completed the second Rust Fundamentals skirmish on TUSST.
+
+Key observations:
+
+- Rust syntax is intentionally strict.
+- Cargo workflow is becoming familiar.
+- The study repository is successfully tracking both practical work and documentation.
+- Keeping reproducible evidence alongside code improves long-term learning.
 
 ## 12. References
 

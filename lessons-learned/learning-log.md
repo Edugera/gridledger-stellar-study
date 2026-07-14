@@ -37,3 +37,19 @@ Explain relevant security risks or controls.
 ### Next Action
 
 Define the next concrete action.
+
+## 2026-07-14
+
+### TUSST
+
+Completed Skirmish 1.2 – The Unbending Blade.
+
+Evidence:
+
+- cargo run
+- cargo test
+- TUSST completion
+
+Next step:
+
+Continue Act 01 until completion before starting Control Flow.
