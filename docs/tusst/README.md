@@ -43,15 +43,16 @@ Examples of valid evidence include:
 - contract ID;
 - documented error correction.
 
-## Learning Progress
+## Engineering Roadmap
 
-| Module | Status |
-|---------|---------|
-| Rust Fundamentals | 🟡 In Progress |
-| Control Flow | ⬜ Not Started |
-| Standard Library | ⬜ Not Started |
-| Option | ⬜ Not Started |
-| Result | ⬜ Not Started |
-| Stellar 101 | ⬜ Not Started |
-| Soroban Contracts | ⬜ Not Started |
-| SoroHunter | ⬜ Planned |
+| Track | Status | Current evidence | Next milestone |
+|---|---|---|---|
+| Rust Fundamentals | 🟡 In Progress | Cargo project, `cargo run`, `cargo test`, TUSST Skirmish 1.2 | Complete Act 01 |
+| Control Flow | ⬜ Not Started | — | Begin Act 02 |
+| Standard Library | ⬜ Not Started | — | Complete Act 03 |
+| Option and Result | ⬜ Not Started | — | Error-handling examples |
+| Stellar Fundamentals | ⬜ Not Started | — | Testnet account and transaction |
+| Soroban Contracts | ⬜ Not Started | — | First local contract |
+| Security Baseline | ⬜ Planned | Threat-model structure | Initial threat model |
+| SoroHunter | ⬜ Planned | Security-lab directory | Run benchmark |
+| GridLedger Prototypes | ⬜ Planned | Prototype structure | Contract Registry v0 |

@@ -1,12 +1,33 @@
 # GridLedger Stellar Study
 
-Structured learning and experimentation repository for Rust, Stellar, Soroban and smart contract security applied to GridLedger.
+**Research Notebook documenting the engineering journey behind GridLedger.**
+
+This repository records the study, experimentation, architectural decisions, security analysis and prototype development required to evaluate Rust, Stellar and Soroban components for GridLedger.
+
+It is an educational and research environment. It is not the production GridLedger codebase.
 
 ## Purpose
 
 This repository documents the technical learning path required to design, implement, test and review Stellar and Soroban components that may support the GridLedger architecture.
 
 It is a research and education repository. It is not the production GridLedger codebase.
+
+## Research Notebook Model
+
+The repository follows a progressive engineering model:
+
+```text
+Study
+  ↓
+Reproducible Experiments
+  ↓
+Architecture Decisions
+  ↓
+Security Analysis
+  ↓
+GridLedger Prototypes
+  ↓
+Reusable Technical Knowledge
 
 ## Main Study Areas
 
@@ -67,3 +88,32 @@ GridLedger is being designed as programmable pre-settlement infrastructure for b
 ## Disclaimer
 
 The examples in this repository are educational and experimental. They must not be considered production-ready, audited or suitable for handling real assets without additional review and validation.
+
+## Repository Structure
+
+```text
+docs/
+├── tusst/            TUSST study track
+├── rust/             Rust-specific research notes
+├── stellar/          Stellar network research
+├── soroban/          Soroban contract research
+├── architecture/     Architecture decisions and ADRs
+├── security/         Security standards and analyses
+└── references/       Curated technical references
+
+examples/
+├── rust/             Reproducible Rust examples
+├── stellar/          Stellar experiments
+└── soroban/          Soroban experiments
+
+prototypes/
+├── contract-registry/
+├── collateral/
+├── settlement/
+├── oracle/
+└── authorization/
+
+threat-models/        Formal threat scenarios
+security-labs/        Adversarial and SoroHunter experiments
+lessons-learned/      Consolidated technical lessons
+research-log/         Chronological applied-research record

@@ -161,18 +161,28 @@ The generated Rust project did not contain test functions, so `cargo test` execu
 
 These concepts are foundational for future Soroban and GridLedger development.
 
-Potential applications include:
+Potential GridLedger applications include:
 
-- representing contract identifiers;
-- representing energy quantities;
-- representing prices and settlement amounts;
-- defining immutable configuration values;
-- creating deterministic calculation functions;
-- understanding types before implementing collateral and risk rules.
+- Contract Registry identifiers
+- Settlement amount calculations
+- Collateral value representation
+- Risk engine deterministic functions
+- Oracle data structures
+- Future Soroban smart contract state
 
 No production GridLedger component is being implemented in this module.
 
-## 10. Security Considerations
+## 10. GridLedger Application Assessment
+
+### Knowledge acquired
+
+- Variables
+- Primitive types
+- Functions
+- Cargo workflow
+
+
+## 11. Security Considerations
 
 Rust provides compile-time protections against several memory-safety problems, but it does not automatically prevent incorrect business logic.
 
@@ -187,13 +197,14 @@ Relevant considerations include:
 
 Future GridLedger examples should define numeric boundaries and units explicitly.
 
-## 11. Lessons Learned
+## 12. Lessons Learned
 
 - Cargo projects must be executed from a directory containing `Cargo.toml`.
 - A Rust package can be located inside a larger Git repository.
 - Nested Git repositories should be avoided unless intentionally using submodules.
 - A successful `cargo test` with zero tests confirms compilation, but not application behavior.
 - Documentation should reflect the actual code and executed evidence.
+
 ### Update — Skirmish 1.2
 
 Completed the second Rust Fundamentals skirmish on TUSST.
@@ -205,13 +216,13 @@ Key observations:
 - The study repository is successfully tracking both practical work and documentation.
 - Keeping reproducible evidence alongside code improves long-term learning.
 
-## 12. References
+## 13. References
 
 - TUSST Act 01: To be added after completing the official lesson.
 - Rust documentation: https://doc.rust-lang.org/book/
 - Cargo documentation: https://doc.rust-lang.org/cargo/
 
-## 13. Completion Checklist
+## 14. Completion Checklist
 
 - [ ] TUSST lesson completed
 - [x] Rust project created
@@ -223,3 +234,19 @@ Key observations:
 - [x] GridLedger applicability assessed
 - [x] Security implications assessed
 - [x] Initial lessons learned recorded
+
+
+
+### Potential GridLedger applications
+
+| Dimension | Assessment |
+|-----------|------------|
+| Current applicability | Foundational |
+| Future applicability | High |
+| Related modules | Contract Registry, Settlement Engine, Collateral Engine |
+| Production readiness | Not applicable |
+| Evidence | Local Rust example (`act-01-hello-gridledger`) |
+
+### Notes
+
+This module establishes the Rust foundation required to understand future Soroban smart contracts. No production GridLedger functionality has been implemented yet.
